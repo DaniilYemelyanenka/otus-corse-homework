@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="90673103-ed1c-413c-b90e-d3a30b93bef4" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/Demo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/HomeWork.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/handler/ComplexProcessor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/handler/Handler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/listener/Listener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/listener/ListenerPrinterConsole.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/listener/homework/HistoryListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/listener/homework/HistoryReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/listener/homework/forHomework" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/model/Message.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/model/ObjectForMessage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/processor/LoggerProcessor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/processor/Processor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/processor/ProcessorConcatFields.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/processor/ProcessorUpperField10.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/by/yemelyanenko/processor/homework/forHomework" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/by/yemelyanenko/handler/ComplexProcessorTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/by/yemelyanenko/listener/homework/HistoryListenerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../gradle/libs.versions.toml" beforeDir="false" afterPath="$PROJECT_DIR$/../gradle/libs.versions.toml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NFF2oymt1HVnp4kOPyvBft7clO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "hw07-patterns",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "E:/course homeworks/otus-corse-homeworks/hw07-patterns"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="90673103-ed1c-413c-b90e-d3a30b93bef4" name="Changes" comment="" />
+      <created>1796834704117</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796834704117</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
